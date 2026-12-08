@@ -9,12 +9,12 @@ jobs:
     name: "Homebrew spec update checker"
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
       - name: Run the check script
         run: bash homebrew_check_latest_release.sh
 
       - name: Update homebrew spec file
-        uses: technote-space/create-pr-action@v2
+        uses: technote-space/create-pr-action@91114507cf92349bec0a9a501c2edf1635427bc5 # v2
         with:
           EXECUTE_COMMANDS: bash homebrew_check_latest_release.sh
           ONLY_DEFAULT_BRANCH: true
