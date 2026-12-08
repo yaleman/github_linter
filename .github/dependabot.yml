@@ -9,7 +9,17 @@ updates:
       timezone: "Australia/Brisbane"
     groups:
       all:
-        dependency-type: all
+        dependency-type: "production"
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: weekly
+      day: saturday
+      time: "02:00"
+      timezone: "Australia/Brisbane"
+    groups:
+      all:
+        dependency-type: "development"
   - package-ecosystem: github-actions
     directory: /
     schedule:
@@ -19,4 +29,34 @@ updates:
       timezone: "Australia/Brisbane"
     groups:
       all:
-        dependency-type: all
+        dependency-type: "production"
+  - package-ecosystem: github-actions
+    directory: /github_linter/fixes/github_actions/
+    schedule:
+      interval: weekly
+      day: saturday
+      time: "02:00"
+      timezone: "Australia/Brisbane"
+    groups:
+      all:
+        dependency-type: "production"
+  - package-ecosystem: github-actions
+    directory: /github_linter/fixes/dependabot/
+    schedule:
+      interval: weekly
+      day: saturday
+      time: "02:00"
+      timezone: "Australia/Brisbane"
+    groups:
+      all:
+        dependency-type: "production"
+  - package-ecosystem: github-actions
+    directory: /github_linter/fixes/homebrew/
+    schedule:
+      interval: weekly
+      day: saturday
+      time: "02:00"
+      timezone: "Australia/Brisbane"
+    groups:
+      all:
+        dependency-type: "production"
