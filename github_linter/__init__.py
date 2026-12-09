@@ -104,7 +104,7 @@ class GithubLinter:
 
     def check_rate_limits(self) -> int:
         """checks the rate limits and returns a number of seconds to wait"""
-        rate_limits = self.github.get_rate_limit()
+        rate_limits = self.github.current_rate_limits.update().resources
         logger.debug(json.dumps(rate_limits, indent=4, default=str, ensure_ascii=False))
         sleep_time = 0
 
