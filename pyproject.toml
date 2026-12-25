@@ -67,7 +67,7 @@ dev = [
     "ruff>=0.17.7",
     "ty>=1.5.0",
     "types-pytz>=2026.6.0.20261206",
-    "types-pyyaml>=6.0.12.20261206",
+    "types-pyyaml>=6.0.12.20261220",
     "types-requests>=2.33.0.20261030",
     "pytest-asyncio>=1.5.0",
 ]
